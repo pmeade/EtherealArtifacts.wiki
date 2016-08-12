@@ -1,17 +1,12 @@
-Welcome to the EtherealArtifacts wiki!
+# Ethereal Artifacts
 
-=================
-Short Description
-=================
 
+### Short Description
 We create objects (Artifacts) on a blockchain. These Artifacts are created by combining two or more Artifacts of the same type and executing a genetic algorithm. In addition of the set of values that comprise the unique Artifact, it also links back to it's ancestors in a pedigree chain.
 
 Each Artifact provides a public method that allows it to be combined to create new Artifacts. This method can be configured to change a fee for use.
 
-========================
-Use Case - Ether Flowers
-========================
-
+### Use Case - Ether Flowers
 Imagine a function (Visualizer) that produces a 3d visualization of a flower using a set of values (genes) as input. The function itself is immaterial, but some sort of fractal seems like a good candidate. The Visualizer is custom build to make 3d flowers, but the genes determine things like stem length and thickness, number of petals, petal shape, color(s), texture etc.
 
 An Ether Flower has the following properties
@@ -24,9 +19,7 @@ When a flower is generated it stores these values in the blockchain. Using the v
 
 The user would then see the flower grow, develop through its lifecycle and eventually die. While the flower is alive it can be publically accessed as a parent to create new flowers.
 
-Example
--------
-
+### Example
 A simple visualizer exists that considers the following genes.
 
 Stem height: 1 to 10
@@ -70,9 +63,7 @@ When you visualize the first flower you will see a short, stubby dark green stem
 
 When you visualize the second flower you will see a tall, thin bright green stem holding a red flower with a some blue and a hint of green. It takes about a week to mature.
 
-Breeding
---------
-
+### Breeding
 In addition to the descriptive genes, the flowers have genes that describe their breeding. These are:
 
 Max Number of Children: 0 to 100
