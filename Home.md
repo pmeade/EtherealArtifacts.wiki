@@ -1,5 +1,16 @@
 # Ethereal Artifacts
 
+## Product Overview
+Ethereal Artifacts are unique objects, generated through genetic algorithms, that are recorded on the blockchain. Each object can potentially be used to spawn new objects that inherit some of the properties of the parent.
+
+This is an intentionally abstract concept, but there are concrete use cases that will be detailed in this document.
+
+## Technical Overview
+
+Artifacts are contracts with
+* A set genes
+* A pedigree listing the parents of the artifact
+* An API for viewing, transferring ownership and breeding
 
 ### Short Description
 We create objects (Artifacts) on a blockchain. These Artifacts are created by combining two or more Artifacts of the same type and executing a genetic algorithm. In addition of the set of values that comprise the unique Artifact, it also links back to it's ancestors in a pedigree chain.
