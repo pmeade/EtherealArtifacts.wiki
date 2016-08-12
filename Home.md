@@ -12,10 +12,14 @@ Artifacts are contracts with
 * A pedigree listing the parents of the artifact
 * An API for viewing, transferring ownership and breeding
 
-### Short Description
-We create objects (Artifacts) on a blockchain. These Artifacts are created by combining two or more Artifacts of the same type and executing a genetic algorithm. In addition of the set of values that comprise the unique Artifact, it also links back to it's ancestors in a pedigree chain.
+### Use Case - Power Swords
 
-Each Artifact provides a public method that allows it to be combined to create new Artifacts. This method can be configured to change a fee for use.
+Imagine a simple video game in which each player has a Power Sword. A Power Sword has three properties
+* How much damage they deal
+* How much damage the block
+* How often they attack (measured in seconds)
+
+
 
 ### Use Case - Ether Flowers
 Imagine a function (Visualizer) that produces a 3d visualization of a flower using a set of values (genes) as input. The function itself is immaterial, but some sort of fractal seems like a good candidate. The Visualizer is custom build to make 3d flowers, but the genes determine things like stem length and thickness, number of petals, petal shape, color(s), texture etc.
