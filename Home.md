@@ -21,6 +21,13 @@ Imagine a simple video game in which each player has a Power Sword. A Power Swor
 * How much damage the block
 * How often they attack (measured in seconds)
 
+The game is played in 1v1 duels. At the end of each match the winner gets to create a new sword using their opponents sword and their own as parents. Additionally, players can pay a fee to another player to use their sword as a parent. Each sword can have two or more parents.
+
+The sword properties are determined using three pairs of genes. Each gene can be dominant or recessive. The rules for a stat are as follows:
+* If both genes are dominant or recessive than the value of the stat is the mean of the two genes
+* If one gene is dominant and the other recessive then the stat is equal to value of the dominant gene.
+
+When swords are combined, the new sword has a probability of inheriting a gene equal to the proportion of ancestry they get from a particular parent. (**for example ** a player generates a new sword that is 50% their current sword, 25% their opponents sword and 25% the sword of the best player)
 
 
 ### Use Case - Ether Flowers
