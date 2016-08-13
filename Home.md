@@ -27,7 +27,11 @@ The sword properties are determined using three pairs of genes. Each gene can be
 * If both genes are dominant or recessive than the value of the stat is the mean of the two genes
 * If one gene is dominant and the other recessive then the stat is equal to value of the dominant gene.
 
-When swords are combined, the new sword has a probability of inheriting a gene equal to the proportion of ancestry they get from a particular parent. (**for example ** a player generates a new sword that is 50% their current sword, 25% their opponents sword and 25% the sword of the best player)
+When swords are combined, the new sword has a probability of inheriting a gene equal to the proportion of ancestry they get from a particular parent. (**for example** a player generates a new sword that is 50% their current sword, 25% their opponents sword and 25% the sword of the best player).
+
+Additionally there is a 10% chance that a gene will mutate +/- one digit whenever it is copied to a new generation.
+
+The above game creates a situation in which players are rewarded for having good equipment. They can buy better equipment from each other, or they can try their luck with breeding new equipment. When breeding new equipment they are incentivized to pay for genetic access to superior equipment.
 
 
 ### Use Case - Ether Flowers
