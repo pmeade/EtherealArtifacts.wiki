@@ -1,4 +1,4 @@
-# WIP WIP WIP WIP Sorry I'll get this fleshed out as soon as I can WIP WIP WIP
+# WIP WIP WIP WIP
 
 # Ethereal Artifacts
 
