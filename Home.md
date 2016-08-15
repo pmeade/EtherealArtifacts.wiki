@@ -1,4 +1,3 @@
-# WIP WIP WIP WIP
 
 # Ethereal Artifacts
 
