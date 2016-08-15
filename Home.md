@@ -39,9 +39,9 @@ Imagine a function (Visualizer) that produces a 3d visualization of a flower usi
 
 An Ether Flower has the following properties
 
-	- A set of genes used for physically rendering it
-	- A set of genes that describe how it reproduces (how many times it can be used to reproduce etc)
-	- A set of genes that describe how it changes over time and how long it lives
+* A set of genes used for physically rendering it
+* A set of genes that describe how it reproduces (how many times it can be used to reproduce etc)
+* A set of genes that describe how it changes over time and how long it lives
 	
 When a flower is generated it stores these values in the blockchain. Using the visualizer, a user would specify the address of a flower. In addition to the genes of the flower, the visualizer would use a value associated with the block the flower was minted in. 
 
